@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Login | MediTrust Hospital</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-light bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+      <img src="images/logo.png" height="40" class="me-2">
+      MediTrust Hospital
+    </a>
+  </div>
+</nav>
+
+<!-- ================= ADMIN LOGIN ================= -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row justify-content-center align-items-center">
+
+      <!-- LOGIN CARD -->
+      <div class="col-md-5">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body p-4">
+
+            <div class="text-center mb-4">
+              <h3 class="fw-bold">Admin Login</h3>
+              <p class="text-muted small mb-0">
+                Authorized administrators only
+              </p>
+            </div>
+
+          <form action="admin-dashboard.html">
+
+
+              <div class="mb-3">
+                <label class="form-label">Admin Email</label>
+                <input type="email"
+                       class="form-control"
+                       placeholder="admin@meditrust.com"
+                       required>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password"
+                       class="form-control"
+                       placeholder="Enter admin password"
+                       required>
+              </div>
+
+              <div class="d-grid mt-4">
+                <!-- Later backend connect -->
+                <a href="admin-dashboard.html" class="btn btn-primary">
+                  Login as Admin
+                </a>
+              </div>
+
+            </form>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- IMAGE -->
+      <div class="col-md-6 d-none d-md-block text-center">
+        <img src="images/login-bg.png"
+             class="img-fluid rounded"
+             alt="Admin Login">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -2,7 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+
+  <!-- ✅ FIXED VIEWPORT -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <title>Book Appointment | MediTrust Hospital</title>
 
   <!-- Bootstrap CSS -->
@@ -16,8 +19,9 @@
 </head>
 <body>
 
-  <!-- ================= NAVBAR ================= -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+
     <div class="container">
       <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
         <img src="images/logo.png" alt="MediTrust Logo" height="40" class="me-2">
@@ -30,12 +34,34 @@
 
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
-          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
-          <li class="nav-item">
-            <a class="nav-link active" href="appointment.html">Appointment</a>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="doctors.html">Find A Doctor</a></li>     
+          <!-- SPECIALITIES DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"
+               href="specialities.html"
+               id="specialitiesDropdown"
+               role="button"
+               data-bs-toggle="dropdown"
+               aria-expanded="false">
+              Specialities
+            </a>
+
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="specialities/cardiology.html">Cardiology</a></li>
+              <li><a class="dropdown-item" href="specialities/cancer-care.html">Cancer Care</a></li>
+              <li><a class="dropdown-item" href="specialities/orthopedics.html">Orthopedics</a></li>
+              <li><a class="dropdown-item" href="specialities/neurology.html">Neurology</a></li>
+              <li><a class="dropdown-item" href="specialities/gastroenterology.html">Gastroenterology</a></li>
+              <li><a class="dropdown-item" href="specialities/pulmonology.html">Pulmonology</a></li>
+              <li><a class="dropdown-item" href="specialities/urology.html">Urology</a></li>
+              <li><a class="dropdown-item" href="specialities/nephrology.html">Nephrology</a></li>
+            </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="vaccination.html">Vaccination</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
           <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
         </ul>
@@ -43,89 +69,118 @@
     </div>
   </nav>
 
-  <!-- ================= PAGE HEADER ================= -->
-  <section class="py-5 bg-light">
-    <div class="container text-center">
-      <h1 class="fw-bold mb-2">Book an Appointment</h1>
-      <p class="text-muted">
-        Schedule your visit with our medical specialists
-      </p>
-    </div>
-  </section>
+<!-- ================= PAGE HEADER ================= -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h1 class="fw-bold mb-2">Book an Appointment</h1>
+    <p class="text-muted">
+      Schedule your visit with our medical specialists
+    </p>
+  </div>
+</section>
 
-  <!-- ================= APPOINTMENT FORM ================= -->
-  <section class="py-5">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-md-8">
+<!-- ================= APPOINTMENT FORM ================= -->
+<section class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
 
-          <div class="card border-0 shadow-sm">
-            <div class="card-body p-4">
+        <div class="card border-0 shadow-sm">
+          <div class="card-body p-4">
 
-              <form>
+            <form>
 
-                <div class="row">
-                  <div class="col-md-6 mb-3">
-                    <label class="form-label">Patient Name</label>
-                    <input type="text" class="form-control" placeholder="Enter patient name">
-                  </div>
-
-                  <div class="col-md-6 mb-3">
-                    <label class="form-label">Select Doctor</label>
-                    <select class="form-select">
-                      <option selected disabled>Select doctor</option>
-                      <option>Dr. Anil Kumar – Cardiologist</option>
-                      <option>Dr. Priya Sharma – Neurologist</option>
-                      <option>Dr. Ravi Teja – Orthopedic Surgeon</option>
-                    </select>
-                  </div>
+              <!-- Patient + Doctor -->
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">Patient Name</label>
+                  <input type="text" class="form-control"
+                         placeholder="Enter patient name" required>
                 </div>
 
-                <div class="row">
-                  <div class="col-md-6 mb-3">
-                    <label class="form-label">Appointment Date</label>
-                    <input type="date" class="form-control">
-                  </div>
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">Select Doctor</label>
+                  <select class="form-select" required>
+                    <option value="" disabled selected>Select doctor</option>
 
-                  <div class="col-md-6 mb-3">
-                    <label class="form-label">Preferred Time</label>
-                    <input type="time" class="form-control">
-                  </div>
+                    <!-- Cardiology -->
+                    <option>Dr. Anil Kumar – Cardiologist</option>
+
+                    <!-- Neurology -->
+                    <option>Dr. Priya Sharma – Neurologist</option>
+
+                    <!-- Orthopedics -->
+                    <option>Dr. Ravi Teja – Orthopedic Surgeon</option>
+
+                    <!-- Pulmonology -->
+                    <option>Dr. Sneha Reddy – Pulmonologist</option>
+
+                    <!-- Gastroenterology -->
+                    <option>Dr. Karthik Rao – Gastroenterologist</option>
+
+                    <!-- Nephrology -->
+                    <option>Dr. Neha Verma – Nephrologist</option>
+
+                    <!-- Urology -->
+                    <option>Dr. Suresh Naidu – Urologist</option>
+
+                    <!-- Oncology -->
+                    <option>Dr. Pooja Malhotra – Oncologist</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Date & Time -->
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">Appointment Date</label>
+                  <input type="date" class="form-control" required>
                 </div>
 
-                <div class="mb-3">
-                  <label class="form-label">Reason for Visit</label>
-                  <textarea class="form-control" rows="3" placeholder="Briefly describe your concern"></textarea>
+                <div class="col-md-6 mb-3">
+                  <label class="form-label">Preferred Time</label>
+                  <input type="time" class="form-control" required>
                 </div>
+              </div>
 
-                <div class="text-center mt-4">
-                  <button type="submit" class="btn btn-primary btn-lg px-5">
-                    Confirm Appointment
-                  </button>
-                </div>
+              <!-- Reason -->
+              <div class="mb-3">
+                <label class="form-label">Reason for Visit</label>
+                <textarea class="form-control"
+                          rows="3"
+                          placeholder="Briefly describe your concern"
+                          required></textarea>
+              </div>
 
-              </form>
+              <!-- Submit -->
+              <div class="text-center mt-4">
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                  Confirm Appointment
+                </button>
+              </div>
 
-            </div>
+            </form>
+
           </div>
-
         </div>
+
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ================= FOOTER ================= -->
-  <footer class="py-4 bg-white border-top">
-    <div class="container text-center">
-      <p class="mb-1 fw-semibold">MediTrust Hospital</p>
-      <p class="text-muted mb-0">
-        © 2026 MediTrust Hospital. All Rights Reserved.
-      </p>
-    </div>
-  </footer>
+<!-- ================= FOOTER ================= -->
+<footer class="py-4 bg-white border-top">
+  <div class="container text-center">
+    <p class="mb-1 fw-semibold">MediTrust Hospital</p>
+    <p class="text-muted mb-0">
+      © 2026 MediTrust Hospital. All Rights Reserved.
+    </p>
+  </div>
+</footer>
 
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>

@@ -38,21 +38,48 @@
 
               <h3 class="fw-bold text-center mb-3">Create Account</h3>
 
+              <!-- SIGNUP ROLE -->
+              <div class="mb-4 text-center">
+                <small class="text-muted d-block mb-2">Register as</small>
+
+                <div class="btn-group w-100" role="group">
+                  <button type="button" class="btn btn-primary">
+                    Patient
+                  </button>
+                  <button type="button" class="btn btn-outline-primary">
+                    Doctor
+                  </button>
+                </div>
+
+                <small class="text-muted d-block mt-2">
+                  Doctor accounts require admin approval
+                </small>
+              </div>
+
               <form>
 
                 <div class="mb-3">
                   <label class="form-label">Full Name</label>
-                  <input type="text" class="form-control" placeholder="Enter your full name">
+                  <input type="text"
+                         class="form-control"
+                         placeholder="Enter your full name"
+                         required>
                 </div>
 
                 <div class="mb-3">
                   <label class="form-label">Email Address</label>
-                  <input type="email" class="form-control" placeholder="Enter your email">
+                  <input type="email"
+                         class="form-control"
+                         placeholder="Enter your email"
+                         required>
                 </div>
 
                 <div class="mb-3">
                   <label class="form-label">Password</label>
-                  <input type="password" class="form-control" placeholder="Create a password">
+                  <input type="password"
+                         class="form-control"
+                         placeholder="Create a password"
+                         required>
                 </div>
 
                 <div class="d-grid mt-4">
@@ -72,7 +99,7 @@
           </div>
         </div>
 
-        <!-- Signup Image (Desktop only) -->
+        <!-- Signup Image -->
         <div class="col-md-6 d-none d-md-block text-center">
           <img src="images/signup-bg.png"
                class="img-fluid rounded"

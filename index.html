@@ -17,7 +17,23 @@
 <body>
 
   <!-- ================= NAVBAR ================= -->
+  <body>
+
+  <!-- ================= TOP INFO BAR ================= -->
+  <div class="bg-primary text-white py-1">
+    <div class="container d-flex justify-content-between align-items-center small">
+      <div>
+        📞 24/7 Helpline: +91 98765 43210 | ✉ support@meditrust.com
+      </div>
+      <div>
+        Emergency Services Available
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= NAVBAR ================= -->
   <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+
     <div class="container">
       <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
         <img src="images/logo.png" alt="MediTrust Logo" height="40" class="me-2">
@@ -30,8 +46,32 @@
 
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
           <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
+          <li class="nav-item"><a class="nav-link" href="doctors.html">Find A Doctor</a></li>     
+          <!-- SPECIALITIES DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"
+               href="specialities.html"
+               id="specialitiesDropdown"
+               role="button"
+               data-bs-toggle="dropdown"
+               aria-expanded="false">
+              Specialities
+            </a>
+
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="specialities/cardiology.html">Cardiology</a></li>
+              <li><a class="dropdown-item" href="specialities/cancer-care.html">Cancer Care</a></li>
+              <li><a class="dropdown-item" href="specialities/orthopedics.html">Orthopedics</a></li>
+              <li><a class="dropdown-item" href="specialities/neurology.html">Neurology</a></li>
+              <li><a class="dropdown-item" href="specialities/gastroenterology.html">Gastroenterology</a></li>
+              <li><a class="dropdown-item" href="specialities/pulmonology.html">Pulmonology</a></li>
+              <li><a class="dropdown-item" href="specialities/urology.html">Urology</a></li>
+              <li><a class="dropdown-item" href="specialities/nephrology.html">Nephrology</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="vaccination.html">Vaccination</a></li>
           <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
           <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
@@ -66,6 +106,85 @@
       </div>
     </div>
   </section>
+  <!-- ================= ABOUT SECTION ================= -->
+<section class="py-5" id="about">
+  <div class="container">
+    
+    <!-- ABOUT INTRO -->
+    <div class="row justify-content-center mb-5">
+      <div class="col-md-10 text-center">
+        <h2 class="fw-bold mb-3">About MediTrust Hospital</h2>
+        <p class="text-muted">
+          MediTrust Hospital is a multi-specialty healthcare institution dedicated to
+          providing high-quality medical services with compassion, integrity, and
+          advanced clinical expertise. We focus on delivering patient-centric care
+          supported by modern technology and experienced healthcare professionals.
+        </p>
+      </div>
+    </div>
+
+    <!-- MISSION & VISION -->
+    <div class="row g-4 mb-5">
+      <div class="col-md-6">
+        <div class="p-4 h-100 border rounded">
+          <h5 class="fw-semibold mb-2">Our Mission</h5>
+          <p class="text-muted mb-0">
+            To deliver safe, ethical, and affordable healthcare services while
+            prioritizing patient well-being, comfort, and trust.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="p-4 h-100 border rounded">
+          <h5 class="fw-semibold mb-2">Our Vision</h5>
+          <p class="text-muted mb-0">
+            To become a trusted healthcare destination known for clinical excellence,
+            innovation, and compassionate patient care.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY PATIENTS TRUST US -->
+    <div class="row justify-content-center">
+      <div class="col-md-10 text-center">
+        <h5 class="fw-semibold mb-3">Why Patients Trust MediTrust</h5>
+        <div class="row g-3">
+          <div class="col-md-3 col-6">
+            <div class="p-3 border rounded h-100">
+              <small class="fw-semibold">Experienced Specialists</small>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="p-3 border rounded h-100">
+              <small class="fw-semibold">Advanced Medical Technology</small>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="p-3 border rounded h-100">
+              <small class="fw-semibold">Patient-Centered Care</small>
+            </div>
+          </div>
+          <div class="col-md-3 col-6">
+            <div class="p-3 border rounded h-100">
+              <small class="fw-semibold">Ethical & Transparent Practices</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- COMPLIANCE LINE -->
+        <p class="text-muted mt-4 mb-0">
+          We strictly adhere to medical standards, patient confidentiality, and
+          ethical healthcare practices.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  
 
   <!-- ================= SERVICES SECTION ================= -->
   <section class="py-5">
@@ -108,6 +227,28 @@
     </div>
   </section>
 
+  <!-- ================= ABOUT HOSPITAL ================= -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-10 text-center">
+          <h2 class="fw-bold mb-3">About MediTrust Hospital</h2>
+          <p class="text-muted">
+            MediTrust Hospital is a multi-specialty healthcare institution dedicated
+            to delivering high-quality medical services with compassion, integrity,
+            and innovation. Our experienced doctors and healthcare professionals
+            focus on providing personalized care to meet the unique needs of every patient.
+          </p>
+          <p class="text-muted mb-0">
+            With advanced medical infrastructure, modern diagnostic facilities, and
+            a patient-first approach, MediTrust Hospital strives to ensure safe,
+            reliable, and accessible healthcare for individuals and families.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ================= CENTRES OF EXCELLENCE ================= -->
   <section class="py-5 bg-light">
     <div class="container text-center">
@@ -124,7 +265,7 @@
         </div>
 
         <div class="col-6 col-md-3 col-lg-2">
-          <img src="https://www.yashodahospitals.com/lps/yashoda-hospitals/assets/images/Cancer-icon.png" width="70" class="mb-2" alt="Oncology">
+          <img src="https://www.yashodahospitals.com/lps/yashoda-hospitals/assets/images/Cancer-icon.png" width="70" class="mb-2" alt="Cancer">
           <h6 class="fw-semibold">Cancer</h6>
         </div>
 
@@ -181,6 +322,7 @@
       </div>
     </div>
   </section>
+  
 
   <!-- ================= FOOTER ================= -->
   <footer class="py-4 bg-white border-top">

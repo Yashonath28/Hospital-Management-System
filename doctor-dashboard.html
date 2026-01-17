@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Doctor Dashboard | MediTrust Hospital</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+<!-- ================= HEADER ================= -->
+<nav class="navbar navbar-light bg-white shadow-sm px-4">
+  <div class="d-flex align-items-center">
+    <img src="images/logo.png" height="38" class="me-2">
+    <strong>MediTrust Doctor Panel</strong>
+  </div>
+
+  <div class="d-flex align-items-center gap-3">
+    <span class="text-muted">Dr. Anil Kumar</span>
+    <img src="images/doctor-avatar.png"
+         width="40"
+         height="40"
+         class="rounded-circle border">
+  </div>
+</nav>
+
+<!-- ================= MAIN LAYOUT ================= -->
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- ========== SIDEBAR ========== -->
+    <div class="col-md-2 bg-white vh-100 shadow-sm p-0">
+
+      <ul class="nav flex-column p-3 gap-2">
+
+        <li class="nav-item">
+          <a class="nav-link fw-semibold text-primary" href="#">
+            Dashboard
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="#">
+            Appointments
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="#">
+            Patients
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="#">
+            Schedule
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link text-dark" href="#">
+            Profile
+          </a>
+        </li>
+
+        <hr>
+
+        <li class="nav-item">
+          <a class="nav-link text-danger fw-semibold" href="login.html">
+            Logout
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- ========== MAIN CONTENT ========== -->
+    <div class="col-md-10 p-4">
+
+      <h4 class="fw-bold mb-4">Doctor Dashboard</h4>
+
+      <!-- STATS -->
+      <div class="row g-4 mb-4">
+
+        <div class="col-md-3">
+          <div class="card shadow-sm border-0 p-3">
+            <h6 class="text-muted">Today Appointments</h6>
+            <h3 class="fw-bold text-primary">12</h3>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm border-0 p-3">
+            <h6 class="text-muted">Total Patients</h6>
+            <h3 class="fw-bold text-success">346</h3>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm border-0 p-3">
+            <h6 class="text-muted">Pending Reports</h6>
+            <h3 class="fw-bold text-warning">5</h3>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card shadow-sm border-0 p-3">
+            <h6 class="text-muted">Completed</h6>
+            <h3 class="fw-bold text-info">189</h3>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- APPOINTMENTS TABLE -->
+      <div class="card border-0 shadow-sm">
+        <div class="card-body">
+
+          <h5 class="fw-semibold mb-3">Today Appointments</h5>
+
+          <table class="table table-bordered align-middle">
+            <thead class="table-light">
+              <tr>
+                <th>Patient</th>
+                <th>Age</th>
+                <th>Problem</th>
+                <th>Time</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>Ramesh Kumar</td>
+                <td>45</td>
+                <td>Chest Pain</td>
+                <td>10:30 AM</td>
+                <td><span class="badge bg-warning">Pending</span></td>
+                <td><button class="btn btn-sm btn-primary">View</button></td>
+              </tr>
+
+              <tr>
+                <td>Sneha Reddy</td>
+                <td>32</td>
+                <td>Headache</td>
+                <td>11:15 AM</td>
+                <td><span class="badge bg-success">Completed</span></td>
+                <td><button class="btn btn-sm btn-primary">View</button></td>
+              </tr>
+
+              <tr>
+                <td>Arjun Rao</td>
+                <td>60</td>
+                <td>Diabetes</td>
+                <td>12:00 PM</td>
+                <td><span class="badge bg-warning">Pending</span></td>
+                <td><button class="btn btn-sm btn-primary">View</button></td>
+              </tr>
+            </tbody>
+          </table>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

@@ -31,27 +31,72 @@
     <div class="container">
       <div class="row align-items-center justify-content-center">
 
-        <!-- Login Form -->
+        <!-- LOGIN FORM -->
         <div class="col-md-5">
           <div class="card shadow-sm border-0">
             <div class="card-body p-4">
 
-              <h3 class="fw-bold text-center mb-3">Login</h3>
+              <h3 class="fw-bold text-center mb-1">Login</h3>
+              <p class="text-center text-muted mb-4">
+                Select your role to continue
+              </p>
 
-              <form>
+              <!-- ROLE SELECTION -->
+              <div class="row g-3 mb-4 text-center">
+
+                <!-- PATIENT -->
+                <div class="col-4">
+                  <a href="login.html" class="text-decoration-none text-dark">
+                    <div class="role-box active">
+                      👤
+                      <div class="fw-semibold mt-1">Patient</div>
+                    </div>
+                  </a>
+                </div>
+
+                <!-- DOCTOR -->
+                <div class="col-4">
+                 <a href="doctor-login.html" class="text-decoration-none text-dark">
+                    <div class="role-box">
+                      🩺
+                      <div class="fw-semibold mt-1">Doctor</div>
+                    </div>
+                  </a>
+                </div>
+
+                <!-- ADMIN -->
+                <div class="col-4">
+                 <a href="admin-login.html" class="text-decoration-none text-dark">
+                    <div class="role-box">
+                      🛡
+                      <div class="fw-semibold mt-1">Admin</div>
+                    </div>
+                  </a>
+                </div>
+
+              </div>
+
+              <!-- FORM -->
+               <form action="patient-dashboard.html">
 
                 <div class="mb-3">
                   <label class="form-label">Email Address</label>
-                  <input type="email" class="form-control" placeholder="Enter your email">
+                  <input type="email"
+                         class="form-control"
+                         placeholder="Enter your email"
+                         required>
                 </div>
 
                 <div class="mb-3">
                   <label class="form-label">Password</label>
-                  <input type="password" class="form-control" placeholder="Enter your password">
+                  <input type="password"
+                         class="form-control"
+                         placeholder="Enter your password"
+                         required>
                 </div>
 
                 <div class="d-grid mt-4">
-                  <button type="submit" class="btn btn-primary">
+                  <button type="submit" class="btn btn-primary btn-lg">
                     Login
                   </button>
                 </div>
@@ -67,7 +112,7 @@
           </div>
         </div>
 
-        <!-- Login Image (Desktop only) -->
+        <!-- LOGIN IMAGE -->
         <div class="col-md-6 d-none d-md-block text-center">
           <img src="images/login-bg.png"
                class="img-fluid rounded"

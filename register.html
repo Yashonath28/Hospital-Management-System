@@ -17,7 +17,8 @@
 <body>
 
   <!-- ================= NAVBAR ================= -->
-  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+ <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+
     <div class="container">
       <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
         <img src="images/logo.png" alt="MediTrust Logo" height="40" class="me-2">
@@ -30,11 +31,33 @@
 
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="doctors.html">Doctors</a></li>
-          <li class="nav-item">
-            <a class="nav-link active" href="register.html">Register</a>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="doctors.html">Find A Doctor</a></li>     
+          <!-- SPECIALITIES DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"
+               href="specialities.html"
+               id="specialitiesDropdown"
+               role="button"
+               data-bs-toggle="dropdown"
+               aria-expanded="false">
+              Specialities
+            </a>
+
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="specialities/cardiology.html">Cardiology</a></li>
+              <li><a class="dropdown-item" href="specialities/cancer-care.html">Cancer Care</a></li>
+              <li><a class="dropdown-item" href="specialities/orthopedics.html">Orthopedics</a></li>
+              <li><a class="dropdown-item" href="specialities/neurology.html">Neurology</a></li>
+              <li><a class="dropdown-item" href="specialities/gastroenterology.html">Gastroenterology</a></li>
+              <li><a class="dropdown-item" href="specialities/pulmonology.html">Pulmonology</a></li>
+              <li><a class="dropdown-item" href="specialities/urology.html">Urology</a></li>
+              <li><a class="dropdown-item" href="specialities/nephrology.html">Nephrology</a></li>
+            </ul>
           </li>
+          <li class="nav-item"><a class="nav-link" href="vaccination.html">Vaccination</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
           <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
           <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
           <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
@@ -67,20 +90,22 @@
                 <div class="row">
                   <div class="col-md-6 mb-3">
                     <label class="form-label">Full Name</label>
-                    <input type="text" class="form-control" placeholder="Enter full name">
+                    <input type="text" class="form-control"
+                           placeholder="Enter full name" required>
                   </div>
 
                   <div class="col-md-6 mb-3">
                     <label class="form-label">Age</label>
-                    <input type="number" class="form-control" placeholder="Enter age">
+                    <input type="number" class="form-control"
+                           placeholder="Enter age" required>
                   </div>
                 </div>
 
                 <div class="row">
                   <div class="col-md-6 mb-3">
                     <label class="form-label">Gender</label>
-                    <select class="form-select">
-                      <option selected disabled>Select gender</option>
+                    <select class="form-select" required>
+                      <option value="" selected disabled>Select gender</option>
                       <option>Male</option>
                       <option>Female</option>
                       <option>Other</option>
@@ -89,13 +114,15 @@
 
                   <div class="col-md-6 mb-3">
                     <label class="form-label">Phone Number</label>
-                    <input type="tel" class="form-control" placeholder="Enter phone number">
+                    <input type="tel" class="form-control"
+                           placeholder="Enter phone number" required>
                   </div>
                 </div>
 
                 <div class="mb-3">
                   <label class="form-label">Health Concern</label>
-                  <textarea class="form-control" rows="3" placeholder="Describe your concern"></textarea>
+                  <textarea class="form-control" rows="3"
+                            placeholder="Describe your concern" required></textarea>
                 </div>
 
                 <div class="text-center mt-4">

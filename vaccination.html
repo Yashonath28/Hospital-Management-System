@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vaccination | MediTrust Hospital</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f9fbff;
+    }
+
+    /* Banner */
+    .vaccine-hero {
+      background: linear-gradient(
+        rgba(0,0,0,0.45),
+        rgba(0,0,0,0.45)
+      ),
+      url("images/vaccination-banner.jpg");
+      background-size: cover;
+      background-position: center;
+      height: 700px;
+      display: flex;
+      align-items: center;
+      color: #fff;
+    }
+
+    .vaccine-hero h1 {
+      font-size: 3rem;
+      font-weight:700;
+    }
+
+    /* Content */
+    .vaccine-content h2 {
+      color: #0d47a1;
+      font-weight: 700;
+      margin-top: 40px;
+    }
+
+    .vaccine-content p {
+      color: #444;
+      line-height: 1.8;
+      margin-top: 10px;
+    }
+
+    /* Tables */
+    table {
+      background: #fff;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    thead {
+      background: #0d6efd;
+      color: #fff;
+    }
+
+    th, td {
+      padding: 14px;
+      vertical-align: top;
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="MediTrust Logo" height="40" class="me-2">
+        MediTrust
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="doctors.html">Find A Doctor</a></li>     
+          <!-- SPECIALITIES DROPDOWN -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle"
+               href="specialities.html"
+               id="specialitiesDropdown"
+               role="button"
+               data-bs-toggle="dropdown"
+               aria-expanded="false">
+              Specialities
+            </a>
+
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="specialities/cardiology.html">Cardiology</a></li>
+              <li><a class="dropdown-item" href="specialities/cancer-care.html">Cancer Care</a></li>
+              <li><a class="dropdown-item" href="specialities/orthopedics.html">Orthopedics</a></li>
+              <li><a class="dropdown-item" href="specialities/neurology.html">Neurology</a></li>
+              <li><a class="dropdown-item" href="specialities/gastroenterology.html">Gastroenterology</a></li>
+              <li><a class="dropdown-item" href="specialities/pulmonology.html">Pulmonology</a></li>
+              <li><a class="dropdown-item" href="specialities/urology.html">Urology</a></li>
+              <li><a class="dropdown-item" href="specialities/nephrology.html">Nephrology</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="vaccination.html">Vaccination</a></li>
+          <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+          <li class="nav-item"><a class="nav-link" href="appointment.html">Appointment</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- ================= HERO ================= -->
+<section class="vaccine-hero">
+  <div class="container">
+    <h1>Vaccination</h1>
+    <p class="lead mt-2">Protecting Lives Through Immunization</p>
+  </div>
+</section>
+
+<!-- ================= CONTENT ================= -->
+<section class="py-5 vaccine-content">
+  <div class="container">
+
+    <h2>Vaccinations for Adults and Children: Why They're Essential</h2>
+    <p>
+      Prevention is the best way to protect your health, and no defense mechanism
+      is stronger than vaccination. Vaccines protect individuals and communities
+      from serious and life-threatening infections.
+    </p>
+
+    <h2>How do vaccines help you?</h2>
+    <p>
+      Vaccines stimulate the immune system to recognize pathogens and develop
+      antibodies without causing illness. Once exposed, the immune system remembers
+      how to fight the disease effectively.
+    </p>
+
+    <h2>Role of vaccines in children</h2>
+    <p>
+      Early immunization builds strong immunity in children, protecting them from
+      diseases such as measles, polio, diphtheria and whooping cough.
+    </p>
+
+    <h2>Vaccination among adults</h2>
+    <p>
+      Adult immunity weakens with age. Booster vaccinations help maintain immunity,
+      especially for people with chronic illnesses.
+    </p>
+
+    <h2>How vaccines contribute to herd immunity</h2>
+    <p>
+      When most of the population is vaccinated, disease spread is reduced —
+      protecting vulnerable individuals who cannot receive vaccines.
+    </p>
+
+    <h2>The role of vaccination in disease eradication</h2>
+    <p>
+      Vaccination has eradicated smallpox and nearly eliminated polio globally,
+      proving its power in public health protection.
+    </p>
+
+    <!-- ================= CHILD TABLE ================= -->
+    <h2 class="mt-5">Vaccination for Children – MediTrust Hospital</h2>
+
+    <div class="table-responsive mt-3">
+      <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th>Age</th>
+            <th>Vaccines</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>At Birth (within 24 hours)</td>
+            <td>BCG, Hepatitis B (Birth Dose), OPV-0</td>
+          </tr>
+          <tr>
+            <td>6 Weeks</td>
+            <td>Pentavalent-1, OPV-1, IPV-1, Rotavirus-1, PCV-1</td>
+          </tr>
+          <tr>
+            <td>10 Weeks</td>
+            <td>Pentavalent-2, OPV-2, Rotavirus-2</td>
+          </tr>
+          <tr>
+            <td>14 Weeks</td>
+            <td>Pentavalent-3, OPV-3, IPV-2, Rotavirus-3, PCV-2</td>
+          </tr>
+          <tr>
+            <td>9–12 Months</td>
+            <td>MR-1, JE-1 (endemic), PCV Booster</td>
+          </tr>
+          <tr>
+            <td>16–24 Months</td>
+            <td>DPT Booster-1, OPV Booster, MR-2, Vitamin A</td>
+          </tr>
+          <tr>
+            <td>4–6 Years</td>
+            <td>DPT/DT Booster, IPV Booster</td>
+          </tr>
+          <tr>
+            <td>10–14 Years</td>
+            <td>Td Booster, HPV Vaccine</td>
+          </tr>
+          <tr>
+            <td>16–18 Years</td>
+            <td>Td Booster</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- ================= ADULT TABLE ================= -->
+    <h2 class="mt-5">Vaccination for Adults – MediTrust Hospital</h2>
+
+    <div class="table-responsive mt-3">
+      <table class="table table-bordered">
+        <thead>
+          <tr>
+            <th>Age / Group</th>
+            <th>Vaccine</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>18–26 Years</td>
+            <td>HPV Vaccine</td>
+            <td>Prevents cervical & oropharyngeal cancers</td>
+          </tr>
+          <tr>
+            <td>All Adults</td>
+            <td>Td / Tdap</td>
+            <td>Booster every 10 years</td>
+          </tr>
+          <tr>
+            <td>All Adults</td>
+            <td>Influenza</td>
+            <td>Annual vaccination</td>
+          </tr>
+          <tr>
+            <td>Adults ≥ 50 Years</td>
+            <td>Pneumococcal</td>
+            <td>Prevents pneumonia</td>
+          </tr>
+          <tr>
+            <td>All Adults</td>
+            <td>Hepatitis A & B</td>
+            <td>Recommended for all adults</td>
+          </tr>
+          <tr>
+            <td>High-risk Adults</td>
+            <td>Typhoid, Rabies</td>
+            <td>Based on exposure risk</td>
+          </tr>
+          <tr>
+            <td>Travelers</td>
+            <td>Yellow Fever</td>
+            <td>Mandatory for certain countries</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-4 bg-white border-top text-center">
+  <p class="mb-1 fw-semibold">MediTrust Hospital</p>
+  <p class="text-muted mb-0">© 2026 MediTrust Hospital. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

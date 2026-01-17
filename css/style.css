@@ -1,9 +1,9 @@
 /* ==================================================
-   MediTrust Hospital - Global Styles
-   Clean | Professional | Corporate Medical UI
+   MediTrust Hospital – Enterprise Medical UI
+   Designed like Apollo / Mayo Clinic / NHS
 ================================================== */
 
-/* -------- Reset / Base -------- */
+/* -------------------- RESET -------------------- */
 * {
   margin: 0;
   padding: 0;
@@ -12,55 +12,170 @@
 
 body {
   font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
-  color: #212529;
   background-color: #ffffff;
+  color: #1f2d3d;
   line-height: 1.6;
 }
 
-/* -------- Navbar -------- */
+/* -------------------- COLORS -------------------- */
+:root {
+  --primary: #0d6efd;
+  --dark-blue: #0b1b32;
+  --soft-blue: #f2f7ff;
+  --light-bg: #f7f9fc;
+  --border: #e6edf5;
+  --text-muted: #6c757d;
+}
+
+/* -------------------- NAVBAR -------------------- */
 .navbar {
-  background-color: #ffffff;
+  background: #ffffff;
+  border-bottom: 1px solid var(--border);
+  padding: 14px 0;
 }
 
 .navbar-brand {
   font-size: 1.6rem;
   font-weight: 700;
-  color: #0d6efd;
+  color: var(--primary);
 }
 
 .navbar-brand:hover {
   color: #0b5ed7;
 }
 
-.nav-link {
+/* 🔥 IMPORTANT FIX */
+.navbar-nav .nav-link {
   font-weight: 500;
-  margin-left: 12px;
-  color: #212529;
+  margin-left: 14px;
+  color: #1f2d3d;
+  white-space: nowrap;       /* ✅ prevents text breaking */
+  padding: 8px 14px;
 }
 
 .nav-link:hover {
-  color: #0d6efd;
+  color: var(--primary);
 }
 
 .nav-link.active {
-  color: #0d6efd !important;
+  color: var(--primary) !important;
 }
 
-/* -------- Sections -------- */
+/* -------------------- HERO SECTION -------------------- */
+.hero-section {
+  background: linear-gradient(180deg, #f2f7ff 0%, #ffffff 70%);
+  padding: 90px 0;
+}
+
+.display-5 {
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* -------------------- BADGE -------------------- */
+.badge {
+  font-size: 0.85rem;
+  padding: 6px 14px;
+}
+
+/* -------------------- SECTIONS -------------------- */
 section {
-  border-bottom: 1px solid #f1f1f1;
+  border-bottom: 1px solid var(--border);
 }
 
-/* -------- Headings -------- */
-h1, h2, h3, h4, h5 {
-  font-weight: 700;
-  color: #212529;
+/* -------------------- ABOUT -------------------- */
+#about {
+  background-color: #fbfdff;
+  padding: 80px 0;
 }
 
-/* -------- Buttons -------- */
+/* -------------------- WHY CHOOSE US -------------------- */
+.why-choose {
+  background-color: var(--light-bg);
+  padding: 80px 0;
+}
+
+.why-choose .border {
+  background: #ffffff;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  transition: 0.35s ease;
+}
+
+.why-choose .border:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.06);
+}
+
+/* -------------------- CARDS -------------------- */
+.card {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+}
+
+.card-body {
+  background: #ffffff;
+}
+
+/* -------------------- DOCTOR IMAGES -------------------- */
+.card img {
+  width: 110px;
+  height: 110px;
+  border-radius: 100%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 14px auto;
+}
+
+/* -------------------- CENTRES OF EXCELLENCE -------------------- */
+.excellence-section {
+  background-color: var(--soft-blue);
+  padding: 90px 0;
+}
+
+.excellence-section img {
+  transition: 0.3s ease;
+}
+
+.excellence-section div:hover img {
+  transform: scale(1.12);
+}
+
+/* -------------------- STATS -------------------- */
+.stats-section {
+  background: #ffffff;
+  padding: 80px 0;
+}
+
+.stats-section h2 {
+  font-size: 44px;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+/* -------------------- FORMS -------------------- */
+.form-label {
+  font-weight: 500;
+}
+
+.form-control,
+.form-select {
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--primary);
+  box-shadow: none;
+}
+
+/* -------------------- BUTTONS -------------------- */
 .btn-primary {
-  background-color: #0d6efd;
+  background-color: var(--primary);
   border: none;
+  padding: 10px 22px;
+  font-weight: 500;
 }
 
 .btn-primary:hover {
@@ -68,44 +183,50 @@ h1, h2, h3, h4, h5 {
 }
 
 .btn-outline-primary:hover {
-  color: #fff;
+  color: #ffffff;
 }
 
-/* -------- Cards -------- */
-.card {
-  border-radius: 8px;
+/* -------------------- LOGIN / SIGNUP -------------------- */
+.auth-section {
+  background: linear-gradient(180deg, #f2f7ff, #ffffff);
+  padding: 80px 0;
 }
 
-.card-body {
-  background-color: #ffffff;
+/* -------------------- LOGIN ROLE BOX -------------------- */
+.role-box {
+  border: 1px solid #dee2e6;
+  border-radius: 10px;
+  padding: 18px 10px;
+  background: #ffffff;
+  cursor: pointer;
+  transition: 0.3s ease;
 }
 
-/* -------- Forms -------- */
-.form-label {
-  font-weight: 500;
-}
-
-.form-control,
-.form-select {
-  border-radius: 6px;
-}
-
-.form-control:focus,
-.form-select:focus {
+.role-box:hover {
   border-color: #0d6efd;
-  box-shadow: none;
+  transform: translateY(-3px);
 }
 
-/* -------- Footer -------- */
+.role-box.active {
+  border: 2px solid #0d6efd;
+  background: #f0f6ff;
+}
+
+/* -------------------- FOOTER -------------------- */
 footer {
-  font-size: 0.9rem;
-  color: #6c757d;
-  background-color: #ffffff;
+  background: var(--dark-blue);
+  color: #ffffff;
+  padding: 45px 0;
 }
 
-/* -------- Utilities -------- */
+footer p {
+  color: #b9c7e2;
+  font-size: 0.9rem;
+}
+
+/* -------------------- UTILITIES -------------------- */
 .text-muted {
-  color: #6c757d !important;
+  color: var(--text-muted) !important;
 }
 
 a {
@@ -116,28 +237,176 @@ a:hover {
   text-decoration: underline;
 }
 
-/* -------- Home Page Polish -------- */
-.badge {
-  font-size: 0.85rem;
-  padding: 6px 12px;
-}
-
-.display-5 {
-  line-height: 1.2;
-}
-
-/* -------- Global Image Handling -------- */
 img {
   object-fit: cover;
 }
+/* ==================================================
+   SPECIALITIES PAGES – PROFESSIONAL HOSPITAL UI
+================================================== */
 
-/* -------- Doctor Images (VERY SMALL SIZE FIX) -------- */
-.card img {
-  width: 120px;        /* small size */
-  height: 120px;
-  border-radius: 100%;
-  object-fit: cover;
-  display: block;
-  margin: 0 auto 12px auto;
+/* ---------- Banner Section ---------- */
+.speciality-hero {
+  background: linear-gradient(135deg, #f2f7ff, #ffffff);
+  padding: 90px 0;
+}
+
+.speciality-hero h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #0d6efd;
+}
+
+.speciality-hero ul li {
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+  color: #1f2d3d;
+}
+
+/* ---------- Section Titles ---------- */
+.speciality-section h2 {
+  font-weight: 800;
+  margin-bottom: 25px;
+  color: #1f2d3d;
+}
+
+.speciality-section p {
+  font-size: 1.05rem;
+  color: #6c757d;
+}
+
+/* ---------- Feature List ---------- */
+.speciality-list li {
+  margin-bottom: 10px;
+  padding-left: 24px;
+  position: relative;
+  color: #495057;
+}
+
+.speciality-list li::before {
+  content: "✔";
+  color: #0d6efd;
+  position: absolute;
+  left: 0;
+  font-weight: bold;
+}
+
+/* ---------- Highlight Boxes ---------- */
+.speciality-box {
+  background: #ffffff;
+  border: 1px solid #e6edf5;
+  border-radius: 14px;
+  padding: 28px;
+  height: 100%;
+  transition: 0.3s ease;
+}
+
+.speciality-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(13, 110, 253, 0.08);
+}
+
+/* ---------- Statistics ---------- */
+.speciality-stats {
+  background: #f8fbff;
+  border-radius: 16px;
+  padding: 40px;
+}
+
+.speciality-stats h3 {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #0d6efd;
+}
+
+/* ---------- Appointment CTA ---------- */
+.speciality-cta {
+  background: linear-gradient(135deg, #0d6efd, #084298);
+  color: #ffffff;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.speciality-cta h2 {
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.speciality-cta p {
+  color: #e2e9ff;
+}
+
+.speciality-cta .btn {
+  background: #ffffff;
+  color: #0d6efd;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 30px;
+}
+
+.speciality-cta .btn:hover {
+  background: #e9f0ff;
+}
+
+/* ---------- Breadcrumb ---------- */
+.breadcrumb {
+  background: transparent;
+  padding: 0;
+}
+
+.breadcrumb-item a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.breadcrumb-item.active {
+  color: #6c757d;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .speciality-hero h1 {
+    font-size: 2rem;
+  }
+
+  .speciality-hero {
+    padding: 60px 0;
+  }
+}
+/* ===== Speciality Banner Image Size ===== */
+
+/* ===============================
+   SPECIALITIES ICON SIZE FIX
+================================ */
+
+.speciality-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 50px 30px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+  transition: 0.4s ease;
+  height: 100%;
+}
+
+.speciality-card:hover {
+  transform: translateY(-8px);
+}
+
+/* icon box */
+.speciality-icon {
+  width: 130px;
+  height: 130px;
+  background: #f2f7ff;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+}
+
+/* actual image */
+.speciality-icon img {
+  width: 80x;
+  height: 80px;
 }
 
